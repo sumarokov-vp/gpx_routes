@@ -2,7 +2,7 @@
 <gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:route="http://gpx-routes.example.com/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" version="1.1" creator="https://gpx.studio">
   <metadata>
     <name>Day3 Mae Hong Son - Khun Yuam</name>
-    <desc>Mae Hong Son Loop 2027, день 3, чт 07.01.2027: Mae Hong Son → Khun Yuam. 61.8 км, набор ≈961 м. Трасса 108, остановок нет. Трек 2025 года (komoot). Финиш — въезд в Khun Yuam.</desc>
+    <desc>Mae Hong Son Loop 2027, день 3, чт 07.01.2027: Mae Hong Son → Khun Yuam. 61.8 км, набор 1236 м (Strava). Трасса 108, остановок нет. Трек 2025 года (komoot). Финиш — въезд в Khun Yuam.</desc>
     <author>
       <name>Vladimir Sumarokov 🇰🇿🇷🇺🇹🇭</name>
       <link href="https://www.strava.com/athletes/16069938">
@@ -13,7 +13,7 @@
     <time>2027-01-07T08:15:00+07:00</time>
     <extensions>
       <route:distance>61.8</route:distance>
-      <route:elevation>961</route:elevation>
+      <route:elevation>1236</route:elevation>
     </extensions>
   </metadata>
   <trk>
