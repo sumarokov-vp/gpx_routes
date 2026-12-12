@@ -2,7 +2,7 @@
 <gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:route="http://gpx-routes.example.com/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" version="1.1" creator="https://gpx.studio">
   <metadata>
     <name>Day4 Khun Yuam - Mae Sariang</name>
-    <desc>Mae Hong Son Loop 2027, день 4, пт 08.01.2027: Khun Yuam → Mae Sariang. 91.3 км, набор ≈1058 м. Трасса 108. Трек 2025 года (komoot). Финиш — въезд в Mae Sariang.</desc>
+    <desc>Mae Hong Son Loop 2027, день 4, пт 08.01.2027: Khun Yuam → Mae Sariang. 91.32 км, набор 1722 м (Strava). Трасса 108. Трек 2025 года (komoot). Финиш — въезд в Mae Sariang.</desc>
     <author>
       <name>Vladimir Sumarokov 🇰🇿🇷🇺🇹🇭</name>
       <link href="https://www.strava.com/athletes/16069938">
@@ -12,8 +12,8 @@
     </link>
     <time>2027-01-08T07:45:00+07:00</time>
     <extensions>
-      <route:distance>91.3</route:distance>
-      <route:elevation>1058</route:elevation>
+      <route:distance>91.32</route:distance>
+      <route:elevation>1722</route:elevation>
       <route:stops>
         <route:stop name="Mongkhao Cafe" url="https://maps.apple/p/N_aHW~D1hxF8LS"></route:stop>
       </route:stops>
